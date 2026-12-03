@@ -45,12 +45,12 @@
 
         <!-- internal -->
         <structured-logging.version>3.0.57</structured-logging.version>
-        <private-api-sdk-java.version>7.2.29</private-api-sdk-java.version>
+        <private-api-sdk-java.version>7.2.56</private-api-sdk-java.version>
         <api-sdk-manager-java-library.version>3.0.28</api-sdk-manager-java-library.version>
         <api-helper-java-library.version>3.0.1</api-helper-java-library.version>
 
         <!-- CH Dependencies BOM -->
-        <ch-boms.version>0.1.25</ch-boms.version>
+        <ch-boms.version>0.1.42</ch-boms.version>
         <webcompere-version>2.1.8</webcompere-version>
         <!-- Docker -->
         <jib-maven-plugin.version>3.4.6</jib-maven-plugin.version>
