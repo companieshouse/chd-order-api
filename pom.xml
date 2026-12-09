@@ -39,6 +39,7 @@
         <api-security-java.version>2.0.8</api-security-java.version>
         <commons-lang3.version>3.19.0</commons-lang3.version>
         <system-lambda-version>1.2.1</system-lambda-version>
+        <opentelemetry.core.version>1.67.0</opentelemetry.core.version>
         <opentelemetry-version>2.31.1</opentelemetry-version>
         <opentelemetry.logback.appender.version>2.31.1-alpha</opentelemetry.logback.appender.version>
         <h2database.version>2.4.240</h2database.version>
@@ -72,6 +73,13 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>io.opentelemetry</groupId>
+                <artifactId>opentelemetry-bom</artifactId>
+                <version>${opentelemetry.core.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
             <dependency>
                 <groupId>io.opentelemetry.instrumentation</groupId>
                 <artifactId>opentelemetry-instrumentation-bom</artifactId>
